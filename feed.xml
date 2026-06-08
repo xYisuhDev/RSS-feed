@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Noticias de Videojuegos 2026</title>
+    <link>https://github.com/xYisuhDev/RSS-feed</link>
+    <description>Canal RSS con noticias recientes sobre lanzamientos y actualizaciones de videojuegos.</description>
+    <copyright>Jesús Palma González</copyright>
+
+    <!-- NOTICIA 1 -->
+    <item>
+      <title>Crimson Desert presenta su tráiler de lanzamiento y confirma su llegada</title>
+      <link>https://www.infobae.com/malditos-nerds/</link>
+      <description>El esperado RPG de acción de Pearl Abyss, Crimson Desert, entra en su fase final antes del lanzamiento mundial el 19 de marzo. Se han revelado detalles sobre su protagonista, Kliff, y el rendimiento gráfico en consolas de nueva generación.</description>
+      <author>Infobae (Malditos Nerds)</author>
+      <pubDate>Miércoles, 12 Marzo de 2026</pubDate>
+      <enclosure url="https://tusitio-ejemplo.com/podcasts/crimson-desert.ogg"
+                 type="audio/ogg"
+                 length="300" />
+    </item>
+
+    <!-- NOTICIA 2 -->
+    <item>
+      <title>Slay the Spire 2 debuta en Early Access con modo cooperativo</title>
+      <link>https://games.gg/news/slay-the-spire-2-launch-times/</link>
+      <description>Mega Crit ha lanzado la secuela del aclamado roguelike de cartas en Steam. La gran sorpresa de este acceso anticipado es la inclusión de un modo multijugador para 4 personas y nuevas clases como "The Necrobinder".</description>
+      <author>Games.gg / G2A News</author>
+      <pubDate>Jueves, 05 Marzo de 2026</pubDate>
+      <enclosure url="https://tusitio-ejemplo.com/podcasts/slay-the-spire-2.ogg"
+                 type="audio/ogg"
+                 length="320" />
+    </item>
+
+    <!-- NOTICIA 3 -->
+    <item>
+      <title>El renacimiento de Marathon como extraction shooter ya es una realidad</title>
+      <link>https://www.bungie.net/marathon</link>
+      <description>Bungie ha lanzado oficialmente Marathon, su apuesta por el género de disparos y extracción. El juego llega con soporte completo para juego cruzado (cross-play) y una estética visual rompedora que lo diferencia de sus competidores.</description>
+      <author>Wikipedia / Bungie Press</author>
+      <pubDate>Jueves, 05 Marzo de 2026</pubDate>
+      <enclosure url="https://tusitio-ejemplo.com/podcasts/marathon.ogg"
+                 type="audio/ogg"
+                 length="340" />
+    </item>
+
+    <!-- NOTICIA 4 -->
+    <item>
+      <title>Éxito masivo de Pokémon Pokopia en la nueva Nintendo Switch 2</title>
+      <link>https://nintendoneros.com/pokemon-pokopia</link>
+      <description>Pokémon Pokopia, el spin-off de simulación y construcción, ha superado los 2.2 millones de copias vendidas en apenas 4 días. Es uno de los primeros grandes éxitos que demuestran la potencia de la sucesora de la Switch.</description>
+      <author>Nintendoneros / Reddit (Nintendo Official)</author>
+      <pubDate>Miércoles, 12 Marzo de 2026</pubDate>
+      <enclosure url="https://tusitio-ejemplo.com/podcasts/pokemon-pokopia.ogg"
+                 type="audio/ogg"
+                 length="280" />
+    </item>
+
+    <!-- NOTICIA 5 -->
+    <item>
+      <title>World of Warcraft: Midnight abre sus puertas a Quel'Thalas</title>
+      <link>https://www.eurogamer.net/world-of-warcraft-midnight</link>
+      <description>Blizzard ha lanzado oficialmente la expansión Midnight. Los jugadores ya están explorando un Eversong Woods reconstruido y probando el nuevo sistema de "Housing" (vivienda para jugadores), una de las funciones más pedidas en la historia del MMO.</description>
+      <author>Eurogamer / Icy Veins</author>
+      <pubDate>Domingo, 02 Marzo de 2026</pubDate>
+      <enclosure url="https://tusitio-ejemplo.com/podcasts/wow-midnight.ogg"
+                 type="audio/ogg"
+                 length="360" />
+    </item>
+
+  </channel>
+</rss>
